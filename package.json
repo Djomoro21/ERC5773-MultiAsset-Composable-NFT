@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@limitbreak/creator-token-standards": "^5.0.0",
+    "@rmrk-team/evm-contracts": "^2.5.6"
+  }
+}

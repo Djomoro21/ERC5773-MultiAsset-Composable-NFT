@@ -1,0 +1,5 @@
+@openzeppelin/contracts/=lib/@openzeppelin/contracts/
+@rmrk-team/evm-contracts/=lib/@rmrk-team/evm-contracts/
+forge-std/=lib/forge-std/src/
+@limitbreak/=lib/@limitbreak/
+erc721a/=lib/erc721a/
